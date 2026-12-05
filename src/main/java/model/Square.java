@@ -2,12 +2,8 @@ package model;
 
 class Square extends Rectangle {
 
-    public Square(int d) {
-        super(d, d);
-    }
-
-    public Square(Point point, int d) {
-        super(point, d, d);
+    public Square(int x, int y, int d) {
+        super(x, y, d, d);
     }
 
 }
